@@ -4,14 +4,11 @@
   <h1>Student </h1>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=5A67D8&center=true&vCenter=true&width=600&lines=3rd+semester+at+Ganesha+university+of+Education;Currently+Learning+Database+%26+Go;Open+to+Collaborate+on+Projects" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=5A67D8&center=true&vCenter=true&width=1100&lines=3rd+semester+at+Ganesha+University+of+Education;Currently+Learning+Database+%26+Go;Open+to+Collaborate+on+Projects" alt="Typing SVG" />
   </a>
 
   <br/><br/>
 
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Sazuu4ja&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
-  </a>
 
   <br/><br/>
 
@@ -36,12 +33,13 @@
 
   <h3>📊 GitHub Stats</h3>
   <div style="display: flex; justify-content: center; align-items: center;">
-    <img src="https://github-readme-stats.vercel.app/api?username=Sazuu4ja&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="150" alt="stats graph" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sazuu4ja&theme=tokyonight&hide_border=true&layout=compact" height="150" alt="languages graph" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Sazuu4ja&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="stats graph" />
+    <img src="https://nirzak-streak-stats.vercel.app/?user=Sazuu4ja&theme=tokyonight&hide_border=true" alt="streak stats" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sazuu4ja&theme=tokyonight&hide_border=true&layout=compact" alt="languages graph" />
+
   </div>
   <br/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Sazuu4ja&theme=tokyonight&hide_border=true" alt="streak stats" />
-
+  
   <br/><br/>
 
   <h3>✍️ Quote of the Day</h3>
