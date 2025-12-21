@@ -1,9 +1,9 @@
 <div align="center">
 
-  <h1>Hi there, I'm <a href="https://github.com/Sazuu4ja">Sazuu4ja</a>! 👋</h1>
+  <h1>Hi there, I'm <a href="https://github.com/Sazuu4ja">Sazuu4ja</a>!</h1>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=7877FF&width=435&lines=Developer;Gamer;Open+Source+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=7877FF&width=435&lines=Student;Gamer;" alt="Typing SVG" />
   </a>
 
   <br/><br/>
@@ -14,7 +14,7 @@
 
   <br/><br/>
 
-  <h3>💻 Tech Stack</h3>
+  <h3>💻 Language</h3>
   <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
   <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -45,6 +45,8 @@
 
   <h3>✍️ Quote of the Day</h3>
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+  <h3>⛩️ Anime Quote</h3>
+  <img src="https://github-readme-anime-wisdom.vercel.app/api?theme=tokyonight" alt="Anime Quote" />
 
   <br/><br/>
 
@@ -55,6 +57,9 @@
   
   <a href="https://buymeacoffee.com/sazuusora">
     <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" />
+  </a>
+  <a href="https://sociabuzz.com/sazuusora/tribe">
+    <img src="https://img.shields.io/badge/SociaBuzz-41B883?style=for-the-badge&logo=sociabuzz&logoColor=white" />
   </a>
 
 </div>
