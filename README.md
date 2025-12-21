@@ -1,9 +1,10 @@
 <div align="center">
+  <h1>Hi, I'm <a href="https://github.com/Sazuu4ja">Sazuu Sora</a>!</h1>
 
-  <h1>Hi there, I'm <a href="https://github.com/Sazuu4ja">Sazuu4ja</a>!</h1>
+  <h1>Student </h1>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=7877FF&width=435&lines=Student;Gamer;" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=5A67D8&center=true&vCenter=true&width=600&lines=3rd+semester+at+Ganesha+university+of+Education;Currently+Learning+Database+%26+Go;Open+to+Collaborate+on+Projects" alt="Typing SVG" />
   </a>
 
   <br/><br/>
@@ -45,8 +46,6 @@
 
   <h3>✍️ Quote of the Day</h3>
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-  <h3>⛩️ Anime Quote</h3>
-  <img src="https://github-readme-anime-wisdom.vercel.app/api?theme=tokyonight" alt="Anime Quote" />
 
   <br/><br/>
 
